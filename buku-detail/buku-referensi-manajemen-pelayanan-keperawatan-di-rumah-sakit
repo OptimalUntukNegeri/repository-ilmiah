@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Detail Buku | BUKU REFERENSI MANAJEMEN PELAYANAN KEPERAWATAN DI RUMAH SAKIT</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../style-detail.css" />
+    <link rel="icon" href="../img/icon/favicon.ico" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- METADATA GOOGLE SCHOLAR -->
+    <meta name="citation_title" content="BUKU REFERENSI MANAJEMEN PELAYANAN KEPERAWATAN DI RUMAH SAKIT" />
+
+    <meta name="citation_author" content="Sarwoko" />
+    <meta name="citation_author" content="Inggerid Agnes Manoppo" />
+    <meta name="citation_author" content="Puji Rahayu." />
+    <meta name="citation_author" content="Meining Issuryanti" />
+    <meta name="citation_author" content="Ernawati" />
+    <meta name="citation_author" content="Siti hotna siagian" />
+    <meta name="citation_author" content="Sri Ayu Fatmayanti" />
+    <meta name="citation_author" content="Putro Simeulu" />
+    <meta name="citation_author" content="Diah Arruum" />
+    <meta name="citation_author" content="Sri Wahyuni" />
+
+    <meta name="citation_publication_date" content="2026/10/27" />
+    <meta name="citation_isbn" content="978-634-7927-90-3" />
+    <meta name="citation_publisher" content="PT Optimal Untuk negeri" />
+    <meta name="citation_language" content="id" />
+    <meta name="citation_abstract"
+        content="Manajemen pelayanan keperawatan merupakan salah satu pilar utama dalam penyelenggaraan pelayanan rumah sakit yang berkualitas, aman, efektif, dan berorientasi pada kebutuhan pasien. Di tengah meningkatnya kompleksitas pelayanan kesehatan, perkembangan teknologi, tuntutan profesionalisme, serta perubahan kebutuhan masyarakat, pengelolaan pelayanan keperawatan tidak lagi terbatas pada fungsi administratif, tetapi telah berkembang menjadi sistem manajemen strategis yang mengintegrasikan kepemimpinan, tata kelola klinis, pengelolaan sumber daya manusia, penjaminan mutu, dan keselamatan pasien. Kondisi tersebut menuntut adanya pendekatan manajemen yang adaptif, kolaboratif, berbasis bukti, dan berorientasi pada keberlanjutan pelayanan. Buku referensi Manajemen Pelayanan Keperawatan di Rumah Sakit: Strategi, Kepemimpinan, Tata Kelola Klinis, Ketenagaan, Mutu, Keselamatan, dan Transformasi Digital hadir untuk memberikan pemahaman komprehensif mengenai konsep, prinsip, dan penerapan manajemen pelayanan keperawatan dalam sistem organisasi rumah sakit yang dinamis. Pembahasan diawali dengan landasan sistem pelayanan kesehatan, aspek etik dan legal, serta prinsip tata kelola yang menjadi dasar penyelenggaraan pelayanan keperawatan profesional. Selanjutnya, buku ini menguraikan perencanaan strategis dan operasional, pengelolaan kapasitas pelayanan, pengukuran kinerja, struktur organisasi, rentang kendali, model praktik profesional, serta berbagai pendekatan dalam pemberian asuhan keperawatan yang efektif dan berkesinambungan. Aspek tata kelola klinis dan profesional memperoleh perhatian khusus melalui pembahasan mengenai kredensial, penugasan klinis, pemeliharaan mutu profesi, dan pengembangan profesional berkelanjutan. Buku ini juga mengupas pengelolaan sumber daya manusia keperawatan secara menyeluruh, mulai dari perencanaan kebutuhan tenaga berdasarkan beban kerja dan tingkat ketergantungan pasien, komposisi keterampilan tenaga keperawatan (skill mix), penempatan dan penjadwalan staf, hingga rekrutmen, orientasi, pengembangan kompetensi, jenjang karier, evaluasi kinerja, kesejahteraan, dan strategi retensi perawat. Keseluruhan aspek tersebut menjadi fondasi penting dalam membangun tenaga keperawatan yang kompeten, produktif, sejahtera, dan mampu memberikan pelayanan sesuai standar profesional. Lebih lanjut, buku ini mengeksplorasi peran kepemimpinan dalam menciptakan organisasi keperawatan yang tangguh melalui pendekatan systems thinking, motivasi, pengambilan keputusan, dan perencanaan suksesi kepemimpinan. Pembahasan turut mencakup penguatan komunikasi organisasi, delegasi, supervisi, coaching, kolaborasi interprofesional, serta manajemen konflik sebagai unsur penting dalam membangun lingkungan kerja yang harmonis dan mendukung efektivitas tim pelayanan kesehatan. Dalam upaya meningkatkan kualitas pelayanan, buku ini membahas manajemen mutu, audit klinis, indikator sensitif keperawatan, benchmarking, dan strategi peningkatan mutu berkelanjutan. Keselamatan pasien ditempatkan sebagai prioritas melalui penguatan budaya keselamatan, pengelolaan risiko klinis, serta pembelajaran sistematis dari insiden untuk mencegah terulangnya kejadian yang merugikan pasien. Selain itu, pengelolaan alur pasien, optimalisasi kapasitas pelayanan, koordinasi asuhan, kontinuitas perawatan, dan peningkatan pengalaman pasien menjadi bagian penting dalam mewujudkan pelayanan rumah sakit yang terintegrasi, efisien, dan berpusat pada pasien. Seluruh pembahasan tersebut juga memberikan landasan bagi pengembangan manajemen pelayanan keperawatan yang responsif terhadap transformasi digital di lingkungan rumah sakit. Dengan pendekatan yang mengintegrasikan perspektif teoretis, manajerial, klinis, dan organisasi, buku ini diharapkan dapat menjadi sumber referensi ilmiah bagi mahasiswa keperawatan, dosen, peneliti, perawat klinis, kepala ruang, manajer keperawatan, pimpinan rumah sakit, serta pemangku kebijakan pelayanan kesehatan. Buku ini tidak hanya memperkaya pemahaman mengenai manajemen pelayanan keperawatan, tetapi juga mendorong pengambilan keputusan berbasis bukti, penguatan tata kelola profesional, dan pengembangan inovasi pelayanan untuk mewujudkan sistem keperawatan rumah sakit yang unggul, berdaya saing, berkelanjutan, serta mengutamakan mutu dan keselamatan pasien." />
+    <meta name="citation_pdf_url"
+        content="https://optimaluntuknegeri.github.io/repository-ilmiah/files/buku-referensi-manajemen-pelayanan-keperawatan-di-rumah-sakit.pdf" />
+    <meta name="citation_public_url"
+        content="https://optimaluntuknegeri.github.io/repository-ilmiah/buku-detail/buku-referensi-manajemen-pelayanan-keperawatan-di-rumah-sakit.html" />
+    <link rel="canonical"
+        href="https://optimaluntuknegeri.github.io/repository-ilmiah/buku-detail/buku-referensi-manajemen-pelayanan-keperawatan-di-rumah-sakit.html" />
+    <script type="application/ld+json">
+      {
+          "@context": "https://schema.org",
+          "@type": "Book",
+          "name": "BUKU REFERENSI MANAJEMEN PELAYANAN KEPERAWATAN DI RUMAH SAKIT",
+          "author":
+          [
+            {
+                "@type": "Person",
+                "name": "Sarwoko"
+            },
+            {
+                "@type": "Person",
+                "name": "Inggerid Agnes Manoppo"
+            },
+            {
+                "@type": "Person",
+                "name": "Puji Rahayu."
+            },
+            {
+                "@type": "Person",
+                "name": "Meining Issuryanti"
+            },
+            {
+                "@type": "Person",
+                "name": "Ernawati"
+            },
+            {
+                "@type": "Person",
+                "name": "Siti hotna siagian"
+            },
+            {
+                "@type": "Person",
+                "name": "Sri Ayu Fatmayanti"
+            },
+            {
+                "@type": "Person",
+                "name": "Putro Simeulu"
+            },
+            {
+                "@type": "Person",
+                "name": "Diah Arruum"
+            },
+            {
+                "@type": "Person",
+                "name": "Sri Wahyuni"
+            }
+          ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "PT Optimal Untuk Negeri"
+      },
+      "datePublished": "2026-10-27",
+      "bookFormat": "EBook",
+      "inLanguage": "id",
+      "url": "https://optimaluntuknegeri.github.io/repository-ilmiah/buku-detail/buku-referensi-manajemen-pelayanan-keperawatan-di-rumah-sakit.html",
+      "sameAs": "https://optimaluntuknegeri.github.io/repository-ilmiah/files/buku-referensi-manajemen-pelayanan-keperawatan-di-rumah-sakit.pdf",
+      "description": "Manajemen pelayanan keperawatan merupakan salah satu pilar utama dalam penyelenggaraan pelayanan rumah sakit yang berkualitas, aman, efektif, dan berorientasi pada kebutuhan pasien. Di tengah meningkatnya kompleksitas pelayanan kesehatan, perkembangan teknologi, tuntutan profesionalisme, serta perubahan kebutuhan masyarakat, pengelolaan pelayanan keperawatan tidak lagi terbatas pada fungsi administratif, tetapi telah berkembang menjadi sistem manajemen strategis yang mengintegrasikan kepemimpinan, tata kelola klinis, pengelolaan sumber daya manusia, penjaminan mutu, dan keselamatan pasien. Kondisi tersebut menuntut adanya pendekatan manajemen yang adaptif, kolaboratif, berbasis bukti, dan berorientasi pada keberlanjutan pelayanan. Buku referensi Manajemen Pelayanan Keperawatan di Rumah Sakit: Strategi, Kepemimpinan, Tata Kelola Klinis, Ketenagaan, Mutu, Keselamatan, dan Transformasi Digital hadir untuk memberikan pemahaman komprehensif mengenai konsep, prinsip, dan penerapan manajemen pelayanan keperawatan dalam sistem organisasi rumah sakit yang dinamis. Pembahasan diawali dengan landasan sistem pelayanan kesehatan, aspek etik dan legal, serta prinsip tata kelola yang menjadi dasar penyelenggaraan pelayanan keperawatan profesional. Selanjutnya, buku ini menguraikan perencanaan strategis dan operasional, pengelolaan kapasitas pelayanan, pengukuran kinerja, struktur organisasi, rentang kendali, model praktik profesional, serta berbagai pendekatan dalam pemberian asuhan keperawatan yang efektif dan berkesinambungan. Aspek tata kelola klinis dan profesional memperoleh perhatian khusus melalui pembahasan mengenai kredensial, penugasan klinis, pemeliharaan mutu profesi, dan pengembangan profesional berkelanjutan. Buku ini juga mengupas pengelolaan sumber daya manusia keperawatan secara menyeluruh, mulai dari perencanaan kebutuhan tenaga berdasarkan beban kerja dan tingkat ketergantungan pasien, komposisi keterampilan tenaga keperawatan (skill mix), penempatan dan penjadwalan staf, hingga rekrutmen, orientasi, pengembangan kompetensi, jenjang karier, evaluasi kinerja, kesejahteraan, dan strategi retensi perawat. Keseluruhan aspek tersebut menjadi fondasi penting dalam membangun tenaga keperawatan yang kompeten, produktif, sejahtera, dan mampu memberikan pelayanan sesuai standar profesional. Lebih lanjut, buku ini mengeksplorasi peran kepemimpinan dalam menciptakan organisasi keperawatan yang tangguh melalui pendekatan systems thinking, motivasi, pengambilan keputusan, dan perencanaan suksesi kepemimpinan. Pembahasan turut mencakup penguatan komunikasi organisasi, delegasi, supervisi, coaching, kolaborasi interprofesional, serta manajemen konflik sebagai unsur penting dalam membangun lingkungan kerja yang harmonis dan mendukung efektivitas tim pelayanan kesehatan. Dalam upaya meningkatkan kualitas pelayanan, buku ini membahas manajemen mutu, audit klinis, indikator sensitif keperawatan, benchmarking, dan strategi peningkatan mutu berkelanjutan. Keselamatan pasien ditempatkan sebagai prioritas melalui penguatan budaya keselamatan, pengelolaan risiko klinis, serta pembelajaran sistematis dari insiden untuk mencegah terulangnya kejadian yang merugikan pasien. Selain itu, pengelolaan alur pasien, optimalisasi kapasitas pelayanan, koordinasi asuhan, kontinuitas perawatan, dan peningkatan pengalaman pasien menjadi bagian penting dalam mewujudkan pelayanan rumah sakit yang terintegrasi, efisien, dan berpusat pada pasien. Seluruh pembahasan tersebut juga memberikan landasan bagi pengembangan manajemen pelayanan keperawatan yang responsif terhadap transformasi digital di lingkungan rumah sakit. Dengan pendekatan yang mengintegrasikan perspektif teoretis, manajerial, klinis, dan organisasi, buku ini diharapkan dapat menjadi sumber referensi ilmiah bagi mahasiswa keperawatan, dosen, peneliti, perawat klinis, kepala ruang, manajer keperawatan, pimpinan rumah sakit, serta pemangku kebijakan pelayanan kesehatan. Buku ini tidak hanya memperkaya pemahaman mengenai manajemen pelayanan keperawatan, tetapi juga mendorong pengambilan keputusan berbasis bukti, penguatan tata kelola profesional, dan pengembangan inovasi pelayanan untuk mewujudkan sistem keperawatan rumah sakit yang unggul, berdaya saing, berkelanjutan, serta mengutamakan mutu dan keselamatan pasien."
+    }    
+    </script>
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../img/Logo.png" alt="Logo" class="logo-img" />
+            </a>
+        </div>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="#">Kontak</a></li>
+            <li><a href="#">Katalog Buku</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="detail-container">
+
+        <!-- BAGIAN KIRI -->
+        <div class="detail-left">
+            <div class="book-cover-section">
+                <img src="../img/cover/BUKU REFERENSI MANAJEMEN PELAYANAN KEPERAWATAN DI RUMAH SAKIT.jpg"
+                    alt="Cover Buku BUKU REFERENSI MANAJEMEN PELAYANAN KEPERAWATAN DI RUMAH SAKIT" class="book-cover" />
+            </div>
+
+            <p class="book-isbn"><strong>ISBN :</strong> 978-634-7927-90-3</p>
+
+            <p class="book-author">
+                Author: <br><br>
+                <strong>Sarwoko, S.Ag., S.Kep., Ns., M.Kes., M.Kep.</strong><br />
+                <strong>Dr. Ns. Inggerid Agnes Manoppo, S.Kep., M.Kep.</strong><br />
+                <strong>Puji Rahayu., S.Kep., Ns., M.Kep.</strong><br />
+                <strong>Ns. Meining Issuryanti, S.Kep., M.Kep.</strong><br />
+                <strong>Ernawati, S.Kep., Ns., M.Kep.</strong><br />
+                <strong>Ns. Siti hotna siagian, S.Kep., M.Kep.</strong><br />
+                <strong>Ns. Sri Ayu Fatmayanti, M.Kep.</strong><br />
+                <strong>Ns. Putro Simeulu, S.Kep., M.Kep.</strong><br />
+                <strong>Dr. Diah Arruum, S.Kep., Ns., M.Kep.</strong><br />
+                <strong>Sri Wahyuni, S.Kep., Ns., M.Kep.</strong><br />
+            </p>
+        </div>
+
+        <!-- GARIS PEMISAH -->
+        <div class="detail-divider"></div>
+
+        <!-- BAGIAN KANAN -->
+        <div class="detail-right">
+            <h1 class="book-title">BUKU REFERENSI MANAJEMEN PELAYANAN KEPERAWATAN DI RUMAH SAKIT</h1>
+
+            <div class="book-abstract">
+                <h2>Sinopsis</h2>
+                <p>
+                    Manajemen pelayanan keperawatan merupakan salah satu pilar utama dalam
+                    penyelenggaraan pelayanan rumah sakit yang berkualitas, aman, efektif, dan
+                    berorientasi pada kebutuhan pasien. Di tengah meningkatnya kompleksitas pelayanan
+                    kesehatan, perkembangan teknologi, tuntutan profesionalisme, serta perubahan
+                    kebutuhan masyarakat, pengelolaan pelayanan keperawatan tidak lagi terbatas pada
+                    fungsi administratif, tetapi telah berkembang menjadi sistem manajemen strategis
+                    yang mengintegrasikan kepemimpinan, tata kelola klinis, pengelolaan sumber daya
+                    manusia, penjaminan mutu, dan keselamatan pasien. Kondisi tersebut menuntut
+                    adanya pendekatan manajemen yang adaptif, kolaboratif, berbasis bukti, dan
+                    berorientasi pada keberlanjutan pelayanan. <br><br>
+                    Buku referensi Manajemen Pelayanan Keperawatan di Rumah Sakit: Strategi,
+                    Kepemimpinan, Tata Kelola Klinis, Ketenagaan, Mutu, Keselamatan, dan Transformasi
+                    Digital hadir untuk memberikan pemahaman komprehensif mengenai konsep, prinsip,
+                    dan penerapan manajemen pelayanan keperawatan dalam sistem organisasi rumah
+                    sakit yang dinamis. Pembahasan diawali dengan landasan sistem pelayanan kesehatan,
+                    aspek etik dan legal, serta prinsip tata kelola yang menjadi dasar penyelenggaraan
+                    pelayanan keperawatan profesional. Selanjutnya, buku ini menguraikan perencanaan
+                    strategis dan operasional, pengelolaan kapasitas pelayanan, pengukuran kinerja,
+                    struktur organisasi, rentang kendali, model praktik profesional, serta berbagai
+                    pendekatan dalam pemberian asuhan keperawatan yang efektif dan
+                    berkesinambungan. <br><br>
+                    Aspek tata kelola klinis dan profesional memperoleh perhatian khusus melalui
+                    pembahasan mengenai kredensial, penugasan klinis, pemeliharaan mutu profesi, dan
+                    pengembangan profesional berkelanjutan. Buku ini juga mengupas pengelolaan
+                    sumber daya manusia keperawatan secara menyeluruh, mulai dari perencanaan
+                    kebutuhan tenaga berdasarkan beban kerja dan tingkat ketergantungan pasien,
+                    komposisi keterampilan tenaga keperawatan (skill mix), penempatan dan penjadwalan
+                    staf, hingga rekrutmen, orientasi, pengembangan kompetensi, jenjang karier, evaluasi
+                    kinerja, kesejahteraan, dan strategi retensi perawat. Keseluruhan aspek tersebut
+                    menjadi fondasi penting dalam membangun tenaga keperawatan yang kompeten,
+                    produktif, sejahtera, dan mampu memberikan pelayanan sesuai standar profesional. <br><br>
+                    Lebih lanjut, buku ini mengeksplorasi peran kepemimpinan dalam menciptakan
+                    organisasi keperawatan yang tangguh melalui pendekatan systems thinking, motivasi,
+                    pengambilan keputusan, dan perencanaan suksesi kepemimpinan. Pembahasan turut
+                    mencakup penguatan komunikasi organisasi, delegasi, supervisi, coaching, kolaborasi
+                    interprofesional, serta manajemen konflik sebagai unsur penting dalam membangun
+                    lingkungan kerja yang harmonis dan mendukung efektivitas tim pelayanan kesehatan.
+                    Dalam upaya meningkatkan kualitas pelayanan, buku ini membahas manajemen
+                    mutu, audit klinis, indikator sensitif keperawatan, benchmarking, dan strategi
+                    peningkatan mutu berkelanjutan. Keselamatan pasien ditempatkan sebagai prioritas
+                    melalui penguatan budaya keselamatan, pengelolaan risiko klinis, serta pembelajaran
+                    sistematis dari insiden untuk mencegah terulangnya kejadian yang merugikan pasien.
+                    Selain itu, pengelolaan alur pasien, optimalisasi kapasitas pelayanan, koordinasi
+                    asuhan, kontinuitas perawatan, dan peningkatan pengalaman pasien menjadi bagian
+                    penting dalam mewujudkan pelayanan rumah sakit yang terintegrasi, efisien, dan
+                    berpusat pada pasien. Seluruh pembahasan tersebut juga memberikan landasan bagi
+                    pengembangan manajemen pelayanan keperawatan yang responsif terhadap
+                    transformasi digital di lingkungan rumah sakit. <br><br>
+                    Dengan pendekatan yang mengintegrasikan perspektif teoretis, manajerial,
+                    klinis, dan organisasi, buku ini diharapkan dapat menjadi sumber referensi ilmiah bagi
+                    mahasiswa keperawatan, dosen, peneliti, perawat klinis, kepala ruang, manajer
+                    keperawatan, pimpinan rumah sakit, serta pemangku kebijakan pelayanan kesehatan.
+                    Buku ini tidak hanya memperkaya pemahaman mengenai manajemen pelayanan
+                    keperawatan, tetapi juga mendorong pengambilan keputusan berbasis bukti,
+                    penguatan tata kelola profesional, dan pengembangan inovasi pelayanan untuk
+                    mewujudkan sistem keperawatan rumah sakit yang unggul, berdaya saing,
+                    berkelanjutan, serta mengutamakan mutu dan keselamatan pasien.<br><br>
+                </p>
+            </div>
+
+            <!-- TOMBOL -->
+            <div class="download-section">
+                <a href="../files/buku-referensi-manajemen-pelayanan-keperawatan-di-rumah-sakit.pdf" class="btn"
+                    target="_blank">📄
+                    Lihat
+                    PDF</a>
+                <a href="../index.html" class="btn btn-secondary">← Kembali ke Beranda</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section about">
+                <img src="../img/Logo.png" alt="Optimal Untuk Najah" class="footer-logo" />
+                <p>
+                    Kami adalah wadah yang menginspirasi para Dosen dan Mahasiswa untuk mengeksplorasi karya dan inovasi
+                    dalam bidangnya masing-masing.
+                </p>
+            </div>
+            <div class="footer-section links">
+                <h4>Halaman Terkait</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Books</a></li>
+                </ul>
+            </div>
+            <div class="footer-section links">
+                <h4>Tautan Resmi</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 PT Optimal Untuk Negeri</p>
+        </div>
+    </footer>
+
+    <!-- TOGGLE SCRIPT -->
+    <script>
+        document
+            .getElementById("menu-toggle")
+            .addEventListener("click", function () {
+                document.getElementById("nav-links").classList.toggle("show");
+            });
+    </script>
+</body>
+
+</html>
